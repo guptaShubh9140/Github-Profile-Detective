@@ -40,17 +40,17 @@ function Profile({ profile, saved, onSave }) {
   </section>
 }
 
-function Metric({ label, value, icon: Icon, detail }) {
-  return <div className="metric panel"><div className="metric-label"><Icon /> {label}</div><strong>{value == null ? '—' : formatNumber(value)}</strong><small>{detail}</small></div>
+function Metric({ label, value, icon, detail }) {
+  return <div className="metric panel"><div className="metric-label">{icon} {label}</div><strong>{value == null ? '—' : formatNumber(value)}</strong><small>{detail}</small></div>
 }
 
 function Metrics({ data }) {
   const stats = summarize(data.repos)
   return <div className="metrics">
-    <Metric label="Repositories" value={data.profile.public_repos} icon={FiGrid} detail="Public repositories" />
-    <Metric label="Followers" value={data.profile.followers} icon={FiUsers} detail={formatNumber(data.profile.following) + ' following'} />
-    <Metric label="Stars earned" value={stats?.stars} icon={FiStar} detail="Sampled original repos" />
-    <Metric label="Forks received" value={stats?.forks} icon={FiGitBranch} detail="Sampled original repos" />
+    <Metric label="Repositories" value={data.profile.public_repos} icon={<FiGrid />} detail="Public repositories" />
+    <Metric label="Followers" value={data.profile.followers} icon={<FiUsers />} detail={formatNumber(data.profile.following) + ' following'} />
+    <Metric label="Stars earned" value={stats?.stars} icon={<FiStar />} detail="Sampled original repos" />
+    <Metric label="Forks received" value={stats?.forks} icon={<FiGitBranch />} detail="Sampled original repos" />
   </div>
 }
 
