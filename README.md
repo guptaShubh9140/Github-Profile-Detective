@@ -2,6 +2,12 @@
 
 A responsive developer analytics dashboard for investigating public GitHub profiles using React 19, Vite, the GitHub REST API and native browser APIs.
 
+## Live demo
+
+[Open GitHub Profile Detective](https://guptashubh9140.github.io/Github-Profile-Detective/)
+
+The site is hosted on GitHub Pages and automatically redeploys when changes are merged into `master`.
+
 ## Features
 
 - Search a GitHub username, @handle or profile URL.
